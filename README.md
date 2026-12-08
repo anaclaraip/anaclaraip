@@ -19,7 +19,7 @@ ideally where business, logistics and tech meet. Interested in roles such as sup
 - 🌍 Languages spoken: Portuguese (native) · English (fluent, schooled in Ireland) · German (B2, working hard towards C1) · Spanish (basic)
 
 ### 🔭 Projects
-| [**Cybercrime Detective**] | Detective-style educational browser game that teaches 13–18 year olds about cybercrime and how to prevent it | Team project in the Design Thinking course at HHN | 🏆 Best EdGame & Best Design at SEMCON26 demo day | My role: extensive user interviews, card sorting, designing, persona developing, testing
+| **Cybercrime Detective** | Detective-style educational browser game that teaches 13–18 year olds about cybercrime and how to prevent it | Team project in the Design Thinking course at HHN | 🏆 Best EdGame & Best Design at SEMCON26 demo day | My Role: extensive user interviews, card sorting, designing, persona developing, testing
 
 ### 🛠️ Tools & tech
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
@@ -30,7 +30,3 @@ ideally where business, logistics and tech meet. Interested in roles such as sup
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true" alt="GitHub stats" height="150"/>
-</p>
