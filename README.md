@@ -33,6 +33,16 @@
   <a href="https://github.com/anaclaraip/nutrition-in-practice"><img src="project-nutrition.svg" width="49%" alt="nutrition-in-practice"></a>
 </p>
 
+<img src="header-telemetry.svg" width="100%" alt="Telemetry: GitHub stats">
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anaclaraip&show_icons=true&hide_rank=true&custom_title=Observatory%20Readings&bg_color=4A302D&title_color=E8918A&text_color=F7C8BA&icon_color=D4AF68&ring_color=D4AF68&border_color=D4AF68&border_radius=16" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaclaraip&layout=compact&langs_count=6&custom_title=Spectral%20Analysis&bg_color=4A302D&title_color=E8918A&text_color=F7C8BA&icon_color=D4AF68&ring_color=D4AF68&border_color=D4AF68&border_radius=16" alt="Most used languages">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=anaclaraip&background=4A302D&border=D4AF68&stroke=D4AF68&ring=E8918A&fire=D4AF68&currStreakNum=F7C8BA&sideNums=F7C8BA&currStreakLabel=E8918A&sideLabels=B8CDDB&dates=B8CDDB&border_radius=16" alt="Contribution streak">
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Java-4A302D?style=flat-square&logo=openjdk&logoColor=D4AF68" alt="Java">
   <img src="https://img.shields.io/badge/Python-4A302D?style=flat-square&logo=python&logoColor=B8CDDB" alt="Python">
@@ -48,4 +58,3 @@
 </p>
 
 <p align="center"><sub>⋆ ˚｡⋆ ☾ ⋆｡˚ ⋆</sub></p>
-
