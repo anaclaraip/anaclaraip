@@ -1,32 +1,51 @@
-<h1 align="center">Hi, I'm Ana Clara 👋</h1>
-<h3 align="center">Business Engineering (Logistics) student @ Hochschule Heilbronn · learning Java · building real projects</h3>
+<a href="https://www.linkedin.com/in/anacipiekarski/">
+  <img src="banner.svg" width="100%" alt="Ana Clara · Business Engineering · Logistics · Code">
+</a>
 
-<p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="observation-log.svg" width="100%" alt="Observation log: Ana Clara Isidoro Piekarski · Hochschule Heilbronn, Business Engineering (Logistics) · focus: logistics, data and building small, useful tools · Portuguese, English, German (B2), Spanish (basic)">
+
+<img src="header-about.svg" width="100%" alt="About me">
+
+<p>
+<i>Hi, I'm Ana Clara, a Business Engineering (Logistics) student at Hochschule Heilbronn. My favourite place is where business meets tech: figuring out what people actually need, then building, or explaining, the thing that solves it.</i>
 </p>
 
----
+✦ &nbsp;1st semester **Business Engineering (Logistics)** at HHN, plus the HHN Access² foundation year (Informatics profile)<br>
+☾ &nbsp;Interested in how software solves real business problems, especially where logistics, data and tech meet<br>
+✧ &nbsp;Learning **Java** for my degree, and using Python, JavaScript and HTML/CSS in my own projects<br>
+✿ &nbsp;On the people side: user interviews, card sorting, personas and testing<br>
+⋆ &nbsp;Portuguese (native) · English (fluent, schooled in Ireland) · German (B2, working towards C1) · Spanish (basic)
 
-### 💼 Open to work
-I'm looking for a **Werkstudent** position starting **January 2027** in the Heilbronn / Stuttgart area (or remote/hybrid)-
-ideally where business, logistics and tech meet. Interested in roles such as supply chain management, sales operations, process/data analysis, or software development & UI/UX design.
+<img src="header-now.svg" width="100%" alt="Now observing">
 
-### 🙋‍♀️ About me
-- 🎓 1st semester **Business Engineering Logistics Student** at HHN, plus the HHN Access2- Informatics Profile foundation year
-- 🌱 Currently learning **Java** for my degree and applying Python, JavaScript, HTML/CSS in my own projects.
-- 🧠 Interested in how software solves business problems practically
-- 🌍 Languages spoken: Portuguese (native) · English (fluent, schooled in Ireland) · German (B2, working hard towards C1) · Spanish (basic)
+˚ ✦ &nbsp;**Business Engineering (Logistics), HHN**: first year, building the business + engineering foundations<br>
+˚ ☾ &nbsp;**Learning Java**: turning what I learn into small projects I actually use<br>
+˚ ✧ &nbsp;**Exploring where logistics meets data**: how supply chains, numbers and software fit together
 
-### 🔭 Projects
-| **Cybercrime Detective** | Detective-style educational browser game that teaches 13–18 year olds about cybercrime and how to prevent it | Team project in the Design Thinking course at HHN | 🏆 Best EdGame & Best Design at SEMCON26 demo day | My Role: extensive user interviews, card sorting, designing, persona developing, testing
+<img src="header-projects.svg" width="100%" alt="Constellations: projects">
 
-### 🛠️ Tools & tech
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+<p align="center">
+  <img src="project-cybercrime.svg" width="49%" alt="Cybercrime Detective: detective-style browser game teaching 13–18 year olds about cybercrime. Best EdGame and Best Design, SEMCON26.">
+  <a href="https://github.com/anaclaraip/semester-exam-tracker"><img src="project-exams.svg" width="49%" alt="semester-exam-tracker"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/anaclaraip/understand-your-birthchart"><img src="project-birthchart.svg" width="49%" alt="understand-your-birthchart"></a>
+  <a href="https://github.com/anaclaraip/nutrition-in-practice"><img src="project-nutrition.svg" width="49%" alt="nutrition-in-practice"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-4A302D?style=flat-square&logo=openjdk&logoColor=D4AF68" alt="Java">
+  <img src="https://img.shields.io/badge/Python-4A302D?style=flat-square&logo=python&logoColor=B8CDDB" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-4A302D?style=flat-square&logo=javascript&logoColor=D4AF68" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-4A302D?style=flat-square&logo=html5&logoColor=E8918A" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-4A302D?style=flat-square&logo=css&logoColor=B8CDDB" alt="CSS3">
+  <img src="https://img.shields.io/badge/Git-4A302D?style=flat-square&logo=git&logoColor=E8918A" alt="Git">
+  <img src="https://img.shields.io/badge/Excel-4A302D?style=flat-square&logo=microsoftexcel&logoColor=D4AF68" alt="Excel">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anacipiekarski/"><img src="https://img.shields.io/badge/LinkedIn-E8918A?style=for-the-badge&logo=linkedin&logoColor=4A302D" alt="LinkedIn"></a>
+</p>
+
+<p align="center"><sub>⋆ ˚｡⋆ ☾ ⋆｡˚ ⋆</sub></p>
 
